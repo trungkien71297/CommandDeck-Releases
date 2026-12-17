@@ -1,0 +1,14 @@
+Copyright (c) 2026 trungkien71297. All rights reserved.
+
+CommandDeck is proprietary software. No permission is granted to copy,
+modify, merge, publish, distribute, sublicense, or sell copies of the
+CommandDeck source code or binaries, in whole or in part, except as
+explicitly permitted in writing by the copyright holder.
+
+Binaries distributed through official CommandDeck release channels may be
+downloaded and used for personal or internal use, but may not be resold,
+rebranded, or redistributed as a competing product without written
+permission.
+
+Third-party components bundled with CommandDeck binaries are covered by
+their own licenses, included in the `licenses/` directory of each release.
